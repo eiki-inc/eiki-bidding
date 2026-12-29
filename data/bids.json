@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T09:23:36+09:00",
-  "count": 394,
+  "generated_at": "2026-12-30T06:59:03+09:00",
+  "count": 146,
   "items": [
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "航空自衛隊 小松基地",
       "case_type": "役務",
@@ -15,7 +15,7 @@
       "source_url": "https://www.mod.go.jp/asdf/komatsu/6/third/62.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "役務",
@@ -27,355 +27,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-26 19:42:33",
-      "prefecture": "全国",
-      "agency": "厚生労働省",
-      "case_type": "役務",
-      "title": "令和９年度 東京労働局 23区内施設 清掃業務委託",
-      "announcement_date": "2026-12-25",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-26 19:42:33",
-      "prefecture": "全国",
-      "agency": "農林水産省",
-      "case_type": "役務",
-      "title": "【山梨森林管理事務所】令和８年度諏訪森地区松くい虫防除（樹幹注入）請負事業",
-      "announcement_date": "2026-12-25",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-26 19:42:32",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "海上保安大学校自家用電気工作物保守管理",
-      "announcement_date": "2026-12-25",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-26 19:42:32",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "大阪運輸支局 高圧受変電設備トランス更新工事",
-      "announcement_date": "2026-12-25",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-26 19:42:32",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "北海道開発局研修センター庁舎で使用する電気",
-      "announcement_date": "2026-12-25",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-26 19:42:32",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "令和9年度 航空交通管制職員身体検査（単価契約）",
-      "announcement_date": "2026-12-25",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-26 19:42:32",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "ごみ（一般・産業廃棄物）収集運搬処分（単価契約）",
-      "announcement_date": "2026-12-25",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-26 19:42:31",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "情報通信システム保守点検",
-      "announcement_date": "2026-12-25",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-26 19:42:31",
-      "prefecture": "全国",
-      "agency": "厚生労働省",
-      "case_type": "役務",
-      "title": "令和９年度園内清掃業務委託一式",
-      "announcement_date": "2026-12-25",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-25 19:46:19",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "令和９年度三次管内電気通信施設保守",
-      "announcement_date": "2026-12-25",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-25 19:46:17",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "令和８年度 一宮宿舎第１棟外壁補修作業",
-      "announcement_date": "2026-12-25",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-25 19:14:47",
-      "prefecture": "岐阜県",
-      "agency": "大学共同利用機関法人自然科学研究機構核融合科学研究所",
-      "case_type": "建築・解体",
-      "title": "ボイラー用薬品 東西化学産業株式会社製 一式",
-      "announcement_date": "2026-12-25",
-      "url": "https://www.nifs.ac.jp/procurement/kokoku20261225.pdf",
-      "source": "官公需情報ポータル（岐阜県）",
-      "source_id": "kkj-gifu-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-25 19:05:32",
-      "prefecture": "全国",
-      "agency": "財務省門司税関",
-      "case_type": "役務",
-      "title": "政府調達「福岡空港税関支署庁舎（一）、（二）清掃業務委託」（PDF：244KB）",
-      "announcement_date": "2026-12-25",
-      "url": "https://www.customs.go.jp/kyotsu/chotatsu/seifu/s_moji/20261225moji_kaikei_seifutyotatsu.pdf",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-25 19:05:30",
-      "prefecture": "石川県",
-      "agency": "石川県河北郡内灘町",
-      "case_type": "工事",
-      "title": "12月25日入札公告 6災4805号幹8号宮坂・西荒屋線道路災害復旧工事（2工区）",
-      "announcement_date": "2026-12-25",
-      "url": "https://www.town.uchinada.lg.jp/uploaded/attachment/12183.pdf",
-      "source": "官公需情報ポータル（石川県）",
-      "source_id": "kkj-ishikawa-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-25 19:05:30",
-      "prefecture": "石川県",
-      "agency": "石川県河北郡内灘町",
-      "case_type": "工事",
-      "title": "12月25日入札公告 6災4805号幹8号宮坂・西荒屋線道路災害復旧工事（1工区）",
-      "announcement_date": "2026-12-25",
-      "url": "https://www.town.uchinada.lg.jp/uploaded/attachment/12182.pdf",
-      "source": "官公需情報ポータル（石川県）",
-      "source_id": "kkj-ishikawa-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-25 19:05:14",
-      "prefecture": "石川県",
-      "agency": "石川県加賀市",
-      "case_type": "工事",
-      "title": "原水浄水施設整備事業 山中浄水場遠方制御設備更新工事(PDFファイル:195.5KB)",
-      "announcement_date": "2026-12-25",
-      "url": "https://www.city.kaga.ishikawa.jp/material/files/group/127/R8-1153kouji_105.pdf",
-      "source": "官公需情報ポータル（石川県）",
-      "source_id": "kkj-ishikawa-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-25 19:05:09",
-      "prefecture": "全国",
-      "agency": "財務省東京税関",
-      "case_type": "工事",
-      "title": "税関検査場電子申告ゲート関連機器の改修に伴う旅券照合ツールのプログラム変更（PDF：413KB）",
-      "announcement_date": "2026-12-25",
-      "url": "https://www.customs.go.jp/kyotsu/chotatsu/seifu/s_tokyo/ryokenshogotu-ru.pdf",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-25 19:05:07",
-      "prefecture": "福井県",
-      "agency": "福井県あわら市",
-      "case_type": "役務",
-      "title": "令和9年度あわら市障害者相談支援事業委託業務における公募型プロポーザルの実施について",
-      "announcement_date": "2026-12-25",
-      "url": "https://www.city.awara.lg.jp/mokuteki/industry/industry01/industry0106/p015793_d/fil/1-3.pdf",
-      "source": "官公需情報ポータル（福井県）",
-      "source_id": "kkj-fukui-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-26 19:42:32",
-      "prefecture": "全国",
-      "agency": "環境省",
-      "case_type": "工事",
-      "title": "令和8年度皇居外苑北の丸公園樹木手入れ等工事",
-      "announcement_date": "2026-12-24",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-26 19:42:31",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "奄美空港分室整備工事",
-      "announcement_date": "2026-12-24",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-26 19:42:31",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "友部送信所樹木伐採その他作業(単価契約)（東京航空局 東京空港事務所）",
-      "announcement_date": "2026-12-24",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-25 19:46:19",
-      "prefecture": "全国",
-      "agency": "厚生労働省",
-      "case_type": "役務",
-      "title": "松山労働総合庁舎への交通誘導及び駐車場・駐輪場整理業務委託契約",
-      "announcement_date": "2026-12-24",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-25 19:46:19",
-      "prefecture": "全国",
-      "agency": "厚生労働省",
-      "case_type": "役務",
-      "title": "令和９年度札幌東公共職業安定所駐車場等警備業務委託契約",
-      "announcement_date": "2026-12-24",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-25 19:46:19",
-      "prefecture": "全国",
-      "agency": "厚生労働省",
-      "case_type": "役務",
-      "title": "令和９年度小樽公共職業安定所駐車場等警備業務委託契約",
-      "announcement_date": "2026-12-24",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-24 19:43:33",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "建築・解体",
-      "title": "那覇空港上下水道配管工事",
-      "announcement_date": "2026-12-24",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-24 19:43:33",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "【第三管区海上保安本部】用船「東京湾等」（単価契約）",
-      "announcement_date": "2026-12-24",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-24 19:43:32",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "【関東地方整備局、霞ヶ浦導水工事事務所】Ｒ９霞ヶ浦導水電気通信設備保守業務",
-      "announcement_date": "2026-12-24",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-24 19:06:01",
-      "prefecture": "石川県",
-      "agency": "石川県輪島市",
-      "case_type": "工事",
-      "title": "令和８年度 県単急傾斜地崩壊対策工事 古田上野地区[ZIP：7.18MB]",
-      "announcement_date": "2026-12-24",
-      "url": "https://www.city.wajima.ishikawa.jp/docs/2014032000011/file_contents/090128_01.zip",
-      "source": "官公需情報ポータル（石川県）",
-      "source_id": "kkj-ishikawa-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-24 19:05:05",
-      "prefecture": "全国",
-      "agency": "法務省",
-      "case_type": "工事",
-      "title": "R8.12.24公告 新潟刑務所サービス棟等新営工事監理業務",
-      "announcement_date": "2026-12-24",
-      "url": "https://www.moj.go.jp/content/001478314.pdf",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "新潟県",
       "agency": "陸上自衛隊 東部方面会計隊",
       "case_type": "役務",
@@ -387,7 +39,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/eae/kaikei/eafin/koubo.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "新潟県",
       "agency": "陸上自衛隊 東部方面会計隊",
       "case_type": "役務",
@@ -399,7 +51,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/eae/kaikei/eafin/koubo.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "新潟県",
       "agency": "陸上自衛隊 東部方面会計隊",
       "case_type": "役務",
@@ -411,1063 +63,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/eae/kaikei/eafin/koubo.html"
     },
     {
-      "retrieved_at": "2026-12-25 19:46:19",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "航空従事者基盤システムe-Govオンライン申請対応システム改修",
-      "announcement_date": "2026-12-23",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-25 19:46:19",
-      "prefecture": "全国",
-      "agency": "防衛省",
-      "case_type": "役務",
-      "title": "リスク管理枠組みの統一的な制度運用を確保するための支援役務",
-      "announcement_date": "2026-12-23",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-25 19:46:19",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "【東京航空局】新潟空港TSR／TX局舎新築工事（再公告）",
-      "announcement_date": "2026-12-23",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-24 19:43:34",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "建築・解体",
-      "title": "【東京航空局】三沢空港事務所庁舎改修工事",
-      "announcement_date": "2026-12-23",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-24 19:43:33",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "【第三管区海上保安本部】宅配便運送（単価契約）",
-      "announcement_date": "2026-12-23",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-23 19:43:12",
-      "prefecture": "全国",
-      "agency": "厚生労働省",
-      "case_type": "役務",
-      "title": "令和９年度北海道労働局管内庁舎清掃業務委託契約（道東ブロック）",
-      "announcement_date": "2026-12-23",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-23 19:43:12",
-      "prefecture": "全国",
-      "agency": "厚生労働省",
-      "case_type": "役務",
-      "title": "令和９年度北海道労働局管内庁舎清掃業務委託契約（道央ブロック）",
-      "announcement_date": "2026-12-23",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-23 19:43:12",
-      "prefecture": "全国",
-      "agency": "厚生労働省",
-      "case_type": "役務",
-      "title": "令和９年度北海道労働局管内庁舎清掃業務委託契約（道北ブロック）",
-      "announcement_date": "2026-12-23",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-23 19:43:12",
-      "prefecture": "全国",
-      "agency": "厚生労働省",
-      "case_type": "役務",
-      "title": "令和９年度北海道労働局管内庁舎清掃業務委託契約（日胆ブロック）",
-      "announcement_date": "2026-12-23",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-23 19:43:12",
-      "prefecture": "全国",
-      "agency": "厚生労働省",
-      "case_type": "役務",
-      "title": "令和９年度北海道労働局管内庁舎清掃業務委託契約（函館ブロック）",
-      "announcement_date": "2026-12-23",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-23 19:43:12",
-      "prefecture": "全国",
-      "agency": "厚生労働省",
-      "case_type": "役務",
-      "title": "令和９年度北海道労働局管内庁舎清掃業務委託契約（オホーツクブロック）",
-      "announcement_date": "2026-12-23",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-23 19:05:21",
-      "prefecture": "全国",
-      "agency": "法務省長野地方法務局",
-      "case_type": "役務",
-      "title": "令和９年度エプソン製トナーカートリッジ等一式（単価契約）",
-      "announcement_date": "2026-12-23",
-      "url": "https://houmukyoku.moj.go.jp/nagano/content/001476363.pdf",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-23 19:05:20",
-      "prefecture": "全国",
-      "agency": "法務省静岡地方法務局",
-      "case_type": "役務",
-      "title": "令和９年度エプソン製トナーカートリッジ等一式（単価契約）",
-      "announcement_date": "2026-12-23",
-      "url": "https://houmukyoku.moj.go.jp/shizuoka/content/001474959.pdf",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-23 19:05:19",
-      "prefecture": "全国",
-      "agency": "法務省前橋地方法務局",
-      "case_type": "役務",
-      "title": "令和９年度エプソン製トナーカートリッジ等一式（単価契約）",
-      "announcement_date": "2026-12-23",
-      "url": "https://houmukyoku.moj.go.jp/maebashi/content/001475246.pdf",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-23 19:05:17",
-      "prefecture": "全国",
-      "agency": "法務省水戸地方法務局",
-      "case_type": "役務",
-      "title": "令和９年度エプソン製トナーカートリッジ等一式（単価契約）",
-      "announcement_date": "2026-12-23",
-      "url": "https://houmukyoku.moj.go.jp/mito/content/001475428.pdf",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-23 19:05:16",
-      "prefecture": "全国",
-      "agency": "法務省千葉地方法務局",
-      "case_type": "役務",
-      "title": "令和９年度エプソン製トナーカートリッジ等一式（単価契約）（共同調達）",
-      "announcement_date": "2026-12-23",
-      "url": "https://houmukyoku.moj.go.jp/chiba/content/001475336.pdf",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-23 19:05:13",
-      "prefecture": "全国",
-      "agency": "法務省横浜地方法務局",
-      "case_type": "役務",
-      "title": "令和９年度エプソン製トナーカートリッジ等一式（単価契約）",
-      "announcement_date": "2026-12-23",
-      "url": "https://houmukyoku.moj.go.jp/yokohama/content/001474896.pdf",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-23 19:05:12",
-      "prefecture": "全国",
-      "agency": "法務省東京法務局",
-      "case_type": "役務",
-      "title": "令和９年度エプソン製トナーカートリッジ等一式（単価契約）",
-      "announcement_date": "2026-12-23",
-      "url": "https://houmukyoku.moj.go.jp/tokyo/content/001474971.pdf",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-24 19:43:33",
-      "prefecture": "全国",
-      "agency": "防衛省",
-      "case_type": "役務",
-      "title": "高圧分岐盤補修役務",
-      "announcement_date": "2026-12-22",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-24 19:43:33",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "航空機騒音実態把握システムに係る脆弱性診断作業",
-      "announcement_date": "2026-12-22",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-24 19:43:33",
-      "prefecture": "全国",
-      "agency": "防衛省",
-      "case_type": "役務",
-      "title": "物品輸送役務（宅配）",
-      "announcement_date": "2026-12-22",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-24 19:43:33",
-      "prefecture": "全国",
-      "agency": "農林水産省",
-      "case_type": "役務",
-      "title": "入札番号第４号令和８年度東北森林管理局無人航空機バッテリー等",
-      "announcement_date": "2026-12-22",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-24 19:43:33",
-      "prefecture": "全国",
-      "agency": "農林水産省",
-      "case_type": "役務",
-      "title": "入札番号第３号 令和８年度東北森林管理局インクカートリッジ等",
-      "announcement_date": "2026-12-22",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-24 19:43:33",
-      "prefecture": "全国",
-      "agency": "農林水産省",
-      "case_type": "役務",
-      "title": "入札番号 第７号 令和８年度 東北森林管理局 消火機材",
-      "announcement_date": "2026-12-22",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-22 19:45:50",
-      "prefecture": "全国",
-      "agency": "財務省",
-      "case_type": "役務",
-      "title": "自動車保守管理委託業務",
-      "announcement_date": "2026-12-22",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-22 19:45:50",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "建築・解体",
-      "title": "於茂登岳レーダー山頂部受電線更新工事に伴う保管庫の解体工事",
-      "announcement_date": "2026-12-22",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-22 19:45:50",
-      "prefecture": "全国",
-      "agency": "法務省",
-      "case_type": "役務",
-      "title": "山形刑務所Ａ重油供給契約（令和８年度2月期）",
-      "announcement_date": "2026-12-22",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-22 19:45:50",
-      "prefecture": "全国",
-      "agency": "法務省",
-      "case_type": "役務",
-      "title": "山形刑務所及び山形少年鑑別支所白灯油供給契約（令和８年度2月期）",
-      "announcement_date": "2026-12-22",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-22 19:45:50",
-      "prefecture": "全国",
-      "agency": "農林水産省",
-      "case_type": "役務",
-      "title": "入札番号 第２号 令和８年度 東北森林管理局 プリンター等",
-      "announcement_date": "2026-12-22",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-22 19:45:50",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "令和８年度大臣官房広報課会見室改修業務",
-      "announcement_date": "2026-12-22",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-22 19:45:50",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "建築・解体",
-      "title": "【東京航空局】友部航空無線通信所外1か所空気調和設備工事",
-      "announcement_date": "2026-12-22",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-22 19:45:49",
-      "prefecture": "全国",
-      "agency": "環境省",
-      "case_type": "役務",
-      "title": "令和８年度水俣地域の再生・振興等に関する調査研究委託業務",
-      "announcement_date": "2026-12-22",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-22 19:45:49",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "【国土地理院】ＧＮＳＳ連続観測システム（電子基準点等）の保守",
-      "announcement_date": "2026-12-22",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-22 19:45:48",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "令和８年度 白子宿舎A棟揚水ポンプ取替修繕（三重）",
-      "announcement_date": "2026-12-22",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-22 19:45:47",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "令和８年度中国技術応急組立橋架設点検",
-      "announcement_date": "2026-12-22",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-22 19:12:34",
-      "prefecture": "石川県",
-      "agency": "石川県内灘町",
-      "case_type": "工事",
-      "title": "内灘町文化会館冷却塔更新工事",
-      "announcement_date": "2026-12-22",
-      "url": "https://www.ep-bis.supercals.jp/ebidPPIPublish/EjPPIj?KikanNO=1736500",
-      "source": "官公需情報ポータル（石川県）",
-      "source_id": "kkj-ishikawa-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-22 19:12:34",
-      "prefecture": "石川県",
-      "agency": "石川県内灘町",
-      "case_type": "建築・解体",
-      "title": "ハマナス地内他消雪設備工事実施設計業務",
-      "announcement_date": "2026-12-22",
-      "url": "https://www.ep-bis.supercals.jp/ebidPPIPublish/EjPPIj?KikanNO=1736500",
-      "source": "官公需情報ポータル（石川県）",
-      "source_id": "kkj-ishikawa-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-22 19:06:58",
-      "prefecture": "福井県",
-      "agency": "福井県敦賀市",
-      "case_type": "公募・プロポーザル",
-      "title": "敦賀市庁舎売店運営事業公募型プロポーザルの実施について",
-      "announcement_date": "2026-12-22",
-      "url": "https://www.city.tsuruga.lg.jp/uploaded/attachment/16742.pdf",
-      "source": "官公需情報ポータル（福井県）",
-      "source_id": "kkj-fukui-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-22 19:06:57",
-      "prefecture": "福井県",
-      "agency": "福井県敦賀市",
-      "case_type": "公募・プロポーザル",
-      "title": "敦賀市庁舎食堂運営事業公募型プロポーザルの実施について",
-      "announcement_date": "2026-12-22",
-      "url": "https://www.city.tsuruga.lg.jp/uploaded/attachment/16735.pdf",
-      "source": "官公需情報ポータル（福井県）",
-      "source_id": "kkj-fukui-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-22 19:05:30",
-      "prefecture": "石川県",
-      "agency": "石川県輪島市",
-      "case_type": "建築・解体",
-      "title": "中止公告（輪島市門前健民体育館解体工事実施設計業務）[PDF：22.6KB]",
-      "announcement_date": "2026-12-22",
-      "url": "https://www.city.wajima.ishikawa.jp/docs/2014032000011/file_contents/090115_08-2.pdf",
-      "source": "官公需情報ポータル（石川県）",
-      "source_id": "kkj-ishikawa-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-22 19:05:29",
-      "prefecture": "石川県",
-      "agency": "石川県輪島市",
-      "case_type": "建築・解体",
-      "title": "中止公告（旧深見小学校解体工事実施設計業務）[PDF：22.3KB]",
-      "announcement_date": "2026-12-22",
-      "url": "https://www.city.wajima.ishikawa.jp/docs/2014032000011/file_contents/090115_07-2.pdf",
-      "source": "官公需情報ポータル（石川県）",
-      "source_id": "kkj-ishikawa-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-22 19:05:14",
-      "prefecture": "全国",
-      "agency": "法務省千葉地方法務局",
-      "case_type": "工事",
-      "title": "令和８年度千葉地方法務局船橋支局、香取支局及び成田出張所高圧機器等改修工事（訂正）",
-      "announcement_date": "2026-12-22",
-      "url": "https://houmukyoku.moj.go.jp/chiba/content/001476245.pdf",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-23 19:43:11",
-      "prefecture": "新潟県",
-      "agency": "財務省",
-      "case_type": "工事",
-      "title": "新潟美咲合同庁舎２号館構内情報通信網設備UPS更新工事",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータル（新潟県）",
-      "source_id": "kkj-niigata-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-22 19:45:49",
-      "prefecture": "全国",
-      "agency": "防衛省",
-      "case_type": "役務",
-      "title": "誘導弾の射場支援役務 （Phase 1b）",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-22 19:45:47",
-      "prefecture": "全国",
-      "agency": "厚生労働省",
-      "case_type": "役務",
-      "title": "令和９年度北海道労働局管内庁舎清掃業務委託契約（札幌ブロック）",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:32:30",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "和歌山運輸支局構内監視カメラ増設更新工事",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:32:30",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "令和8年度長崎空港連続式摩擦係数測定車測定装置点検整備",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:32:30",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "【東京航空局】新潟空港TSR／TX局舎新築工事監理業務",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:32:29",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "鹿児島空港航空灯火施設維持工事（令和8年度～令和11年度）",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:32:29",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "高知空港航空灯火施設維持工事（令和8年度～令和11年度）",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:32:29",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "長崎空港航空灯火施設維持工事（令和8年度～令和11年度）",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:32:29",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "美保空港航空灯火施設維持工事（令和8年度～令和11年度）",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:32:29",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "徳島空港航空灯火施設維持工事（令和8年度～令和11年度）",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:32:29",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "岩国空港航空灯火施設維持工事（令和8年度～令和11年度）",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:32:29",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "宮崎空港航空灯火施設維持工事（令和8年度～令和11年度）",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:32:29",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "大分空港航空灯火施設維持工事（令和8年度～令和11年度）",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:32:29",
-      "prefecture": "全国",
-      "agency": "農林水産省",
-      "case_type": "設計・測量・コンサル",
-      "title": "北海道森林管理局第4四半期集中調達高性能測量アンテナほか測定機器類",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:32:29",
-      "prefecture": "全国",
-      "agency": "農林水産省",
-      "case_type": "役務",
-      "title": "北海道森林管理局第4四半期集中調達空調服",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:32:29",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "北九州空港航空灯火施設維持工事（令和8年度～令和11年度）",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:32:29",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "八尾空港航空灯火施設維持工事（令和8年度～令和11年度）",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:32:28",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "那覇ＶＯＲＴＡＣ装置更新その他工事外２件工事に係る実施設計",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:32:28",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "小松空港航空灯火施設維持工事（令和8年度～令和11年度）",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:32:28",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "宮古空港ＴＡＰＳ設置工事外５件工事に係る実施設計",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:32:28",
-      "prefecture": "全国",
-      "agency": "農林水産省",
-      "case_type": "役務",
-      "title": "北海道森林管理局第4四半期集中調達林野火災消火用薬剤ほか防火用具類",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:32:28",
-      "prefecture": "全国",
-      "agency": "農林水産省",
-      "case_type": "役務",
-      "title": "北海道森林管理局第4四半期集中調達キャビネットほかオフィス家具類",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:32:28",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "設計・測量・コンサル",
-      "title": "今の山ＡＲＳＲ装置更新外２件実施設計",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:32:27",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "【第四管区海上保安本部_船技工1】20メートル型巡視艇定期修理１",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:32:25",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "設計・測量・コンサル",
-      "title": "山口宇部空港出張所庁舎外４件改修実施設計",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:32:25",
-      "prefecture": "全国",
-      "agency": "法務省",
-      "case_type": "役務",
-      "title": "令和９年度神奈川県及び山梨県内矯正施設電気需給契約",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:32:25",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "【中部運輸局】愛知運輸支局の登録事項等証明書交付業務等の委託業務",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:32:24",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "建築・解体",
-      "title": "能登ARSR局舎空気調和設備工事",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:32:23",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "建築・解体",
-      "title": "美保RCAG送信局舎無線機器室外1か所空気調和設備工事",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-21 19:05:25",
-      "prefecture": "石川県",
-      "agency": "石川県加賀市",
-      "case_type": "工事",
-      "title": "錦城大橋中継ポンプ場 電気設備更新工事(PDFファイル:190.1KB)",
-      "announcement_date": "2026-12-21",
-      "url": "https://www.city.kaga.ishikawa.jp/material/files/group/127/R8-1137kouji_103.pdf",
-      "source": "官公需情報ポータル（石川県）",
-      "source_id": "kkj-ishikawa-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-19 19:31:48",
-      "prefecture": "全国",
-      "agency": "防衛省",
-      "case_type": "役務",
-      "title": "庁舎Ｅ１棟３階情報システム維持管理区画整備に係る執務室改修役務",
-      "announcement_date": "2026-12-18",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-19 19:31:48",
-      "prefecture": "全国",
-      "agency": "防衛省",
-      "case_type": "役務",
-      "title": "庁舎Ａ棟外サイン整備役務",
-      "announcement_date": "2026-12-18",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-19 19:31:47",
-      "prefecture": "全国",
-      "agency": "環境省",
-      "case_type": "工事",
-      "title": "令和８年度皇居外苑外灯LED更新等工事",
-      "announcement_date": "2026-12-18",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-18 19:44:59",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "佐賀空港TSR/TX局舎新築工事",
-      "announcement_date": "2026-12-18",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-18 19:44:59",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "令和９年度 矢作ダム管理所庁舎で使用する電気",
-      "announcement_date": "2026-12-18",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-18 19:44:59",
-      "prefecture": "全国",
-      "agency": "法務省",
-      "case_type": "役務",
-      "title": "【訂正公告分】高松空港上陸審査場デジタルサイネージ供給契約",
-      "announcement_date": "2026-12-18",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-18 19:44:59",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "【第三管区海上保安本部】海上交通情報処理システム装置（東京湾）保守",
-      "announcement_date": "2026-12-18",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-18 19:44:59",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "MOTAS更改に伴う電源等工事に係る設計業務",
-      "announcement_date": "2026-12-18",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-18 19:44:58",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "建築・解体",
-      "title": "航空保安大学校空気調和設備工事基本設計",
-      "announcement_date": "2026-12-18",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-18 19:44:58",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "建築・解体",
-      "title": "佐賀空港庁舎VFR室外1か所空気調和設備工事外3件実施設計",
-      "announcement_date": "2026-12-18",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-18 19:44:58",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "令和８年度 企画部執務室レイアウト変更作業",
-      "announcement_date": "2026-12-18",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-18 19:44:58",
-      "prefecture": "全国",
-      "agency": "国家公安委員会（警察庁）",
-      "case_type": "工事",
-      "title": "【電子可】分電盤更新工事",
-      "announcement_date": "2026-12-18",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-18 19:14:34",
-      "prefecture": "岐阜県",
-      "agency": "大学共同利用機関法人自然科学研究機構核融合科学研究所",
-      "case_type": "役務",
-      "title": "２０２６年度大型ヘリカル実験棟周辺建屋管理システム強化作業 一式",
-      "announcement_date": "2026-12-18",
-      "url": "https://www.nifs.ac.jp/procurement/kokoku20261218.pdf",
-      "source": "官公需情報ポータル（岐阜県）",
-      "source_id": "kkj-gifu-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-18 19:14:34",
-      "prefecture": "岐阜県",
-      "agency": "大学共同利用機関法人自然科学研究機構核融合科学研究所",
-      "case_type": "工事",
-      "title": "管理・福利棟２階他扉改修工事",
-      "announcement_date": "2026-12-18",
-      "url": "https://www.nifs.ac.jp/procurement/koukoku20261218.pdf",
-      "source": "官公需情報ポータル（岐阜県）",
-      "source_id": "kkj-gifu-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-18 19:05:08",
-      "prefecture": "新潟県",
-      "agency": "新潟県阿賀野市",
-      "case_type": "役務",
-      "title": "デ委第33号_パーソナルコンピューター等データ消去業務委託",
-      "announcement_date": "2026-12-18",
-      "url": "https://www.city.agano.niigata.jp/material/files/group/6/dei33_kokoku.pdf",
-      "source": "官公需情報ポータル（新潟県）",
-      "source_id": "kkj-niigata-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "富山県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "役務",
@@ -1479,415 +75,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-17 19:41:18",
-      "prefecture": "全国",
-      "agency": "環境省",
-      "case_type": "工事",
-      "title": "令和８年度京都御苑近衞池改修整備工事",
-      "announcement_date": "2026-12-17",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-17 19:41:18",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "【東京航空局】青森空港出張所庁舎電灯設備改修工事",
-      "announcement_date": "2026-12-17",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-17 19:41:18",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "【東京航空局】性能評価センター給排水衛生設備動力制御盤等その他更新工事",
-      "announcement_date": "2026-12-17",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-17 19:41:18",
-      "prefecture": "全国",
-      "agency": "農林水産省",
-      "case_type": "役務",
-      "title": "【千葉森林管理事務所】令和８年度 銚子地区外松くい虫防除（特別伐倒駆除外）事業",
-      "announcement_date": "2026-12-17",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-17 19:06:59",
-      "prefecture": "石川県",
-      "agency": "石川県輪島市",
-      "case_type": "建築・解体",
-      "title": "旧門前西小学校解体工事[ZIP：68.2MB]",
-      "announcement_date": "2026-12-17",
-      "url": "https://www.city.wajima.ishikawa.jp/docs/2014032000011/file_contents/090204_01.zip",
-      "source": "官公需情報ポータル（石川県）",
-      "source_id": "kkj-ishikawa-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-17 19:05:19",
-      "prefecture": "石川県",
-      "agency": "石川県加賀市",
-      "case_type": "工事",
-      "title": "石川県九谷焼美術館LED化工事(PDFファイル:179KB)",
-      "announcement_date": "2026-12-17",
-      "url": "https://www.city.kaga.ishikawa.jp/material/files/group/127/kouji101.pdf",
-      "source": "官公需情報ポータル（石川県）",
-      "source_id": "kkj-ishikawa-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-17 19:05:14",
-      "prefecture": "全国",
-      "agency": "法務省",
-      "case_type": "工事",
-      "title": "R8.12.9取消公告 神奈川少年更生支援センター（仮称）新営（機械設備）第２期工事",
-      "announcement_date": "2026-12-17",
-      "url": "https://www.moj.go.jp/content/001476221.pdf",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-16 19:45:35",
-      "prefecture": "富山県",
-      "agency": "厚生労働省",
-      "case_type": "役務",
-      "title": "令和９年度 富山労働総合庁舎外４施設で使用する電力供給契約（高圧）",
-      "announcement_date": "2026-12-16",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータル（富山県）",
-      "source_id": "kkj-toyama-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-16 19:45:35",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "高井神島灯台機器改良改修工事",
-      "announcement_date": "2026-12-16",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-16 19:45:35",
-      "prefecture": "全国",
-      "agency": "厚生労働省",
-      "case_type": "役務",
-      "title": "松山公共職業安定所ボイスコールシステム更新等契約",
-      "announcement_date": "2026-12-16",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-16 19:45:35",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "帯広開発建設部管内 自家用電気工作物保守点検",
-      "announcement_date": "2026-12-16",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-16 19:45:35",
-      "prefecture": "全国",
-      "agency": "厚生労働省",
-      "case_type": "役務",
-      "title": "令和9年度埼玉労働局管内１５官署電力供給契約",
-      "announcement_date": "2026-12-16",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-16 19:45:35",
-      "prefecture": "全国",
-      "agency": "農林水産省",
-      "case_type": "役務",
-      "title": "【千葉森林管理事務所】令和９年度千葉森林管理事務所等ガソリン等単価契約",
-      "announcement_date": "2026-12-16",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-16 19:45:34",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "室蘭開発建設部管内 自家用電気工作物保守点検",
-      "announcement_date": "2026-12-16",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-16 19:45:34",
-      "prefecture": "全国",
-      "agency": "防衛省",
-      "case_type": "工事",
-      "title": "シナリオ構築支援ツールの改修",
-      "announcement_date": "2026-12-16",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-16 19:14:52",
-      "prefecture": "岐阜県",
-      "agency": "独立行政法人国立病院機構長良医療センター",
-      "case_type": "役務",
-      "title": "洗濯等技能業務委託契約",
-      "announcement_date": "2026-12-16",
-      "url": "https://nagara.hosp.go.jp/profession/bid/pdf/2026/nagara_bid_2026121601.pdf",
-      "source": "官公需情報ポータル（岐阜県）",
-      "source_id": "kkj-gifu-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-16 19:05:55",
-      "prefecture": "全国",
-      "agency": "厚生労働省国立療養所 宮古南静園",
-      "case_type": "工事",
-      "title": "R8.12.16 公会堂空調設備取替工事（取消）",
-      "announcement_date": "2026-12-16",
-      "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryou/hansen/miyako/_src/sc3018/1.20261216nyusatsukokoku.pdf",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-16 19:45:36",
-      "prefecture": "全国",
-      "agency": "防衛省",
-      "case_type": "役務",
-      "title": "サテライトオフィス用回線の敷設役務",
-      "announcement_date": "2026-12-15",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-16 19:45:34",
-      "prefecture": "岐阜県",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "令和９年度 新丸山ダム工事事務所庁舎で使用する電気",
-      "announcement_date": "2026-12-15",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータル（岐阜県）",
-      "source_id": "kkj-gifu-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-15 19:32:35",
-      "prefecture": "全国",
-      "agency": "防衛省",
-      "case_type": "役務",
-      "title": "航空タービン燃料JetA-1の抜取、移送作業 等",
-      "announcement_date": "2026-12-15",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-15 19:32:35",
-      "prefecture": "全国",
-      "agency": "農林水産省",
-      "case_type": "役務",
-      "title": "入札番号第５号 令和８年度 東北森林管理局 GNSS受信機外",
-      "announcement_date": "2026-12-15",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-15 19:32:35",
-      "prefecture": "全国",
-      "agency": "農林水産省",
-      "case_type": "役務",
-      "title": "入札番号第４号 令和８年度 東北森林管理局 スプレー塗料外",
-      "announcement_date": "2026-12-15",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-15 19:32:35",
-      "prefecture": "全国",
-      "agency": "農林水産省",
-      "case_type": "役務",
-      "title": "入札番号第３号 令和８年度 東北森林管理局 巻立標示板外",
-      "announcement_date": "2026-12-15",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-15 19:32:35",
-      "prefecture": "全国",
-      "agency": "農林水産省",
-      "case_type": "役務",
-      "title": "入札番号第２号 令和８年度 東北森林管理局 ナンバーテープ外",
-      "announcement_date": "2026-12-15",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-15 19:32:34",
-      "prefecture": "全国",
-      "agency": "農林水産省",
-      "case_type": "役務",
-      "title": "入札番号第１号 令和８年度 東北森林管理局 黒肉外",
-      "announcement_date": "2026-12-15",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-15 19:32:34",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "設計・測量・コンサル",
-      "title": "令和8年度住宅宿泊事業法の制度運営に係る次期システムの設計・開発業務",
-      "announcement_date": "2026-12-15",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-15 19:32:34",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "【関東地方整備局、千葉国道事務所】Ｒ９千葉国道事務所管内で使用する低圧電気",
-      "announcement_date": "2026-12-15",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-15 19:32:33",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "設計・測量・コンサル",
-      "title": "那覇空港ＶＯＲ／ＴＡＣ局舎受配電設備更新整備外２件実施設計",
-      "announcement_date": "2026-12-15",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-15 19:32:33",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "令和９年度 天竜川ダム統合管理事務所庁舎外２箇所で使用する電気",
-      "announcement_date": "2026-12-15",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-15 19:32:32",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "【関東地方整備局、本局】Ｒ８執務室等タイルカーペット修繕業務",
-      "announcement_date": "2026-12-15",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-15 19:06:32",
-      "prefecture": "石川県",
-      "agency": "石川県輪島市",
-      "case_type": "建築・解体",
-      "title": "輪島市門前健民体育館解体工事実施設計業務[ZIP：1.8MB]",
-      "announcement_date": "2026-12-15",
-      "url": "https://www.city.wajima.ishikawa.jp/docs/2014032000011/file_contents/090115_08.zip",
-      "source": "官公需情報ポータル（石川県）",
-      "source_id": "kkj-ishikawa-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-15 19:06:30",
-      "prefecture": "石川県",
-      "agency": "石川県輪島市",
-      "case_type": "建築・解体",
-      "title": "旧深見小学校解体工事実施設計業務[ZIP：11.6MB]",
-      "announcement_date": "2026-12-15",
-      "url": "https://www.city.wajima.ishikawa.jp/docs/2014032000011/file_contents/090115_07.zip",
-      "source": "官公需情報ポータル（石川県）",
-      "source_id": "kkj-ishikawa-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-15 19:05:06",
-      "prefecture": "全国",
-      "agency": "法務省",
-      "case_type": "工事",
-      "title": "R8.12.15公告 新潟刑務所サービス棟等新営（電気設備）工事",
-      "announcement_date": "2026-12-15",
-      "url": "https://www.moj.go.jp/content/001475199.pdf",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-15 19:05:05",
-      "prefecture": "全国",
-      "agency": "法務省",
-      "case_type": "工事",
-      "title": "R8.12.15公告 新潟刑務所サービス棟等新営（機械設備）工事",
-      "announcement_date": "2026-12-15",
-      "url": "https://www.moj.go.jp/content/001475215.pdf",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "富山県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "役務",
@@ -1899,7 +87,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "富山県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "役務",
@@ -1911,343 +99,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-16 19:45:34",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "建築・解体",
-      "title": "汽船りんくす引取解体処分",
-      "announcement_date": "2026-12-14",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-16 19:14:53",
-      "prefecture": "岐阜県",
-      "agency": "独立行政法人国立病院機構長良医療センター",
-      "case_type": "役務",
-      "title": "臨床検査管理業務委託（意見招請）",
-      "announcement_date": "2026-12-14",
-      "url": "https://nagara.hosp.go.jp/profession/bid/pdf/2026/nagara_bid_2026121402.pdf",
-      "source": "官公需情報ポータル（岐阜県）",
-      "source_id": "kkj-gifu-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-15 19:32:35",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "瀬嵩埼灯台機器改良改修工事",
-      "announcement_date": "2026-12-14",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-15 19:32:33",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "令和8年度 飯田国道事務所フロア改修作業",
-      "announcement_date": "2026-12-14",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-15 19:32:32",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "大阪空港事務所管制塔VFR室電動遮光カーテン修繕作業",
-      "announcement_date": "2026-12-14",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-15 19:32:32",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "【関東地方整備局、相武国道事務所】Ｒ９Ｊ相武国道事務所管内で使用する低圧電気",
-      "announcement_date": "2026-12-14",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-14 19:19:40",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "【東京航空局】東京国際空港捜索救難業務用機器移設工事（再公告）",
-      "announcement_date": "2026-12-14",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-14 19:19:39",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "巡視船おおみ臨時修理（キセノン灯式探照灯）",
-      "announcement_date": "2026-12-14",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-14 19:19:37",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "【第三管区海上保安本部】東京沖灯浮標交換工事",
-      "announcement_date": "2026-12-14",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-14 19:06:25",
-      "prefecture": "全国",
-      "agency": "厚生労働省国立保健医療科学院",
-      "case_type": "工事",
-      "title": "本館棟非常用発電機用燃料タンク増設工事",
-      "announcement_date": "2026-12-14",
-      "url": "https://www.niph.go.jp/report-chotatsu/report_20261214.pdf",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-11 19:42:54",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "ＬＥＤ照明更新の請負（門司地方海難審判所那覇支所）",
-      "announcement_date": "2026-12-11",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-11 19:42:54",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "関東運輸局管内 ユニットハウス設置に係る電源工事等設計業務",
-      "announcement_date": "2026-12-11",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-11 19:42:54",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "航空気象観測通報業務委託",
-      "announcement_date": "2026-12-11",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-11 19:42:54",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "建築・解体",
-      "title": "巡視船でじまほか３隻通信設備工事",
-      "announcement_date": "2026-12-11",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-11 19:42:54",
-      "prefecture": "全国",
-      "agency": "厚生労働省",
-      "case_type": "建築・解体",
-      "title": "令和８年度 建築物点検業務委託",
-      "announcement_date": "2026-12-11",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-11 19:42:54",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "令和8年度長崎空港10000立級化学消防車(長崎800は910)外1台車検その他整備",
-      "announcement_date": "2026-12-11",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-11 19:42:54",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "建築・解体",
-      "title": "【第四管区海上保安本部_経理工26】国有財産（船舶・四日市地区）解体処分",
-      "announcement_date": "2026-12-11",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-11 19:42:53",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "青森運輸支局電気設備等改修工事設計業務",
-      "announcement_date": "2026-12-11",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-11 19:42:53",
-      "prefecture": "全国",
-      "agency": "防衛省",
-      "case_type": "役務",
-      "title": "南関東防衛局（８）日米交流事業の運営に係る委託業務",
-      "announcement_date": "2026-12-11",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-11 19:42:53",
-      "prefecture": "全国",
-      "agency": "厚生労働省",
-      "case_type": "工事",
-      "title": "伊那公共職業安定所タイルカーペット更新工事",
-      "announcement_date": "2026-12-11",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-11 19:42:53",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "令和９年度 長島ダム管理所庁舎で使用する電気",
-      "announcement_date": "2026-12-11",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-11 19:42:53",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "令和８年度高松空港無線関係施設敷地除草その他作業",
-      "announcement_date": "2026-12-11",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-11 19:42:53",
-      "prefecture": "全国",
-      "agency": "法務省",
-      "case_type": "建築・解体",
-      "title": "令和８年度岡山刑務所第１工場防水改修工事",
-      "announcement_date": "2026-12-11",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-11 19:42:53",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "令和８年度中国技術事務所研修棟床他改修作業",
-      "announcement_date": "2026-12-11",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-11 19:42:53",
-      "prefecture": "全国",
-      "agency": "環境省",
-      "case_type": "役務",
-      "title": "令和８年度ジュゴンと地域社会との共生推進委託業務",
-      "announcement_date": "2026-12-11",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-11 19:06:04",
-      "prefecture": "全国",
-      "agency": "国家公安委員会（警察庁）奈良県警察",
-      "case_type": "工事",
-      "title": "交通信号機新設等工事 第17-2号 (中止)",
-      "announcement_date": "2026-12-11",
-      "url": "https://www.police.pref.nara.jp/cmsfiles/contents/0000008/8260/17-2.pdf",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-11 19:05:11",
-      "prefecture": "新潟県",
-      "agency": "新潟県阿賀町",
-      "case_type": "工事",
-      "title": "2(709)城山浄水場 膜ろ過装置1系電動弁取替工事",
-      "announcement_date": "2026-12-11",
-      "url": "https://www.town.aga.niigata.jp/material/files/group/3/08-709.xls",
-      "source": "官公需情報ポータル（新潟県）",
-      "source_id": "kkj-niigata-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-11 19:05:07",
-      "prefecture": "新潟県",
-      "agency": "新潟県阿賀町",
-      "case_type": "工事",
-      "title": "1(727)松ヶ丘団地C号棟修繕工事",
-      "announcement_date": "2026-12-11",
-      "url": "https://www.town.aga.niigata.jp/material/files/group/3/08-727.xls",
-      "source": "官公需情報ポータル（新潟県）",
-      "source_id": "kkj-niigata-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "福井県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "役務",
@@ -2259,7 +111,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "富山県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "役務",
@@ -2271,271 +123,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-10 19:41:24",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "採用時・一般・特別定期健康診断 単価契約",
-      "announcement_date": "2026-12-10",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-10 19:41:24",
-      "prefecture": "全国",
-      "agency": "厚生労働省",
-      "case_type": "工事",
-      "title": "山口公共職業安定所 ＯＡフロア・タイルカーペット納入設置及び間仕切り変更等工事",
-      "announcement_date": "2026-12-10",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-10 19:41:24",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "奄美空港北側（Ａ工区）樹木等伐採作業",
-      "announcement_date": "2026-12-10",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-10 19:41:23",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "２０メートル型巡視艇定期修理（２０２６－０１４）",
-      "announcement_date": "2026-12-10",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-10 19:41:23",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "建築・解体",
-      "title": "高知空港TSR局舎UPS室空気調和設備工事",
-      "announcement_date": "2026-12-10",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-10 19:06:16",
-      "prefecture": "全国",
-      "agency": "防衛省防衛医科大学",
-      "case_type": "役務",
-      "title": "雨水排水側溝等清掃",
-      "announcement_date": "2026-12-10",
-      "url": "https://www.ndmc.ac.jp/wp-content/uploads/2026/12/134_08-07-31B-0028.pdf",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-10 19:05:05",
-      "prefecture": "全国",
-      "agency": "国家公安委員会（警察庁）青森県警察",
-      "case_type": "役務",
-      "title": "案件0002 学生用椅子売買契約",
-      "announcement_date": "2026-12-10",
-      "url": "https://www.police.pref.aomori.jp/keimubu/kaikei/pdf/261210_anken0002.pdf",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-09 19:44:49",
-      "prefecture": "全国",
-      "agency": "外務省",
-      "case_type": "工事",
-      "title": "外務本省北庁舎個室トイレのウォシュレット更新工事",
-      "announcement_date": "2026-12-09",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-09 19:44:48",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "（本部）一般・特別定期健康診断（単価契約）",
-      "announcement_date": "2026-12-09",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-09 19:44:48",
-      "prefecture": "全国",
-      "agency": "防衛省",
-      "case_type": "役務",
-      "title": "防衛省市ヶ谷ミュージアム展示整備役務 （Ａ棟１階エントランスエリア）",
-      "announcement_date": "2026-12-09",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-09 19:44:48",
-      "prefecture": "全国",
-      "agency": "防衛省",
-      "case_type": "役務",
-      "title": "通信電子器材診断・整備（電波監視解析装置GRQ-63）",
-      "announcement_date": "2026-12-09",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-09 19:44:48",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "空港用5000立級化学消防車2台特別整備（大分空港、鹿児島空港）",
-      "announcement_date": "2026-12-09",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-09 19:44:48",
-      "prefecture": "全国",
-      "agency": "厚生労働省",
-      "case_type": "役務",
-      "title": "愛媛労働局管内12施設における什器等調達契約",
-      "announcement_date": "2026-12-09",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-09 19:44:48",
-      "prefecture": "全国",
-      "agency": "防衛省",
-      "case_type": "役務",
-      "title": "市ヶ谷庁舎配管洗浄役務",
-      "announcement_date": "2026-12-09",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-09 19:44:48",
-      "prefecture": "全国",
-      "agency": "防衛省",
-      "case_type": "役務",
-      "title": "入退庁ゲート管理システムのデータ移行支援等役務",
-      "announcement_date": "2026-12-09",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-09 19:44:48",
-      "prefecture": "全国",
-      "agency": "経済産業省",
-      "case_type": "工事",
-      "title": "令和９・１０年度競争参加資格(建設工事及び測量・建設コンサルタント等業務)定期審査に係る申請内容確認、データ入力及び資格審査結果通知書作成等業務一式",
-      "announcement_date": "2026-12-09",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-09 19:06:50",
-      "prefecture": "新潟県",
-      "agency": "新潟県胎内市",
-      "case_type": "工事",
-      "title": "広域農道下越中部地区舗装補修工事（PDF：585KB）",
-      "announcement_date": "2026-12-09",
-      "url": "https://www.city.tainai.niigata.jp/gyose/nyusatsu/documents/250_koukoku_2026.pdf",
-      "source": "官公需情報ポータル（新潟県）",
-      "source_id": "kkj-niigata-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-09 19:06:50",
-      "prefecture": "新潟県",
-      "agency": "新潟県胎内市",
-      "case_type": "工事",
-      "title": "市道高野・横道線水路新設工事（PDF：318KB）",
-      "announcement_date": "2026-12-09",
-      "url": "https://www.city.tainai.niigata.jp/gyose/nyusatsu/documents/247_koukoku_2026.pdf",
-      "source": "官公需情報ポータル（新潟県）",
-      "source_id": "kkj-niigata-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-09 19:06:50",
-      "prefecture": "新潟県",
-      "agency": "新潟県胎内市",
-      "case_type": "工事",
-      "title": "市道持倉黒俣線道路改良（法面）工事（PDF：316KB）",
-      "announcement_date": "2026-12-09",
-      "url": "https://www.city.tainai.niigata.jp/gyose/nyusatsu/documents/249_koukoku_2026.pdf",
-      "source": "官公需情報ポータル（新潟県）",
-      "source_id": "kkj-niigata-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-09 19:06:50",
-      "prefecture": "新潟県",
-      "agency": "新潟県胎内市",
-      "case_type": "工事",
-      "title": "市道上ノ淵小学校線道路改良工事（第二工区）（PDF：323KB）",
-      "announcement_date": "2026-12-09",
-      "url": "https://www.city.tainai.niigata.jp/gyose/nyusatsu/documents/248_koukoku_2026.pdf",
-      "source": "官公需情報ポータル（新潟県）",
-      "source_id": "kkj-niigata-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-09 19:06:49",
-      "prefecture": "新潟県",
-      "agency": "新潟県胎内市",
-      "case_type": "工事",
-      "title": "公共下水道施設（中条浄化センター脱水ケーキ搬出コンベア更新）工事（PDF：316KB）",
-      "announcement_date": "2026-12-09",
-      "url": "https://www.city.tainai.niigata.jp/gyose/nyusatsu/documents/245_koukoku_2026.pdf",
-      "source": "官公需情報ポータル（新潟県）",
-      "source_id": "kkj-niigata-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-09 19:05:21",
-      "prefecture": "石川県",
-      "agency": "厚生労働省石川労働局",
-      "case_type": "工事",
-      "title": "小松労働基準監督署 空調設備増設工事",
-      "announcement_date": "2026-12-09",
-      "url": "https://jsite.mhlw.go.jp//ishikawa-roudoukyoku/content/contents/002924028.pdf",
-      "source": "官公需情報ポータル（石川県）",
-      "source_id": "kkj-ishikawa-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "福井県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "建築・解体",
@@ -2547,7 +135,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "役務",
@@ -2559,7 +147,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "新潟県",
       "agency": "陸上自衛隊 東部方面会計隊",
       "case_type": "工事",
@@ -2571,7 +159,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/eae/kaikei/eafin/koubo.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "新潟県",
       "agency": "陸上自衛隊 東部方面会計隊",
       "case_type": "工事",
@@ -2583,7 +171,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/eae/kaikei/eafin/koubo.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "新潟県",
       "agency": "陸上自衛隊 東部方面会計隊",
       "case_type": "工事",
@@ -2595,7 +183,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/eae/kaikei/eafin/koubo.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "新潟県",
       "agency": "陸上自衛隊 東部方面会計隊",
       "case_type": "工事",
@@ -2607,7 +195,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/eae/kaikei/eafin/koubo.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "新潟県",
       "agency": "陸上自衛隊 東部方面会計隊",
       "case_type": "工事",
@@ -2619,151 +207,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/eae/kaikei/eafin/koubo.html"
     },
     {
-      "retrieved_at": "2026-12-09 19:05:14",
-      "prefecture": "石川県",
-      "agency": "石川県羽咋市",
-      "case_type": "工事",
-      "title": "道の駅のと千里浜増築工事備品購入業務（その4）",
-      "announcement_date": "2026-12-08",
-      "url": "https://www.city.hakui.lg.jp/material/files/group/5/gssdfgrfsdfgta74g1s671d4ta.pdf",
-      "source": "官公需情報ポータル（石川県）",
-      "source_id": "kkj-ishikawa-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-08 19:33:37",
-      "prefecture": "全国",
-      "agency": "厚生労働省",
-      "case_type": "役務",
-      "title": "令和９年度秋田公共職業安定所外１０施設で使用する電気の供給（高圧）（単価契約）",
-      "announcement_date": "2026-12-08",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-08 19:33:37",
-      "prefecture": "全国",
-      "agency": "厚生労働省",
-      "case_type": "役務",
-      "title": "令和９年度大館労働基準監督署外１施設で使用する電気の供給（低圧）（単価契約）（再度公告）",
-      "announcement_date": "2026-12-08",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-08 19:33:36",
-      "prefecture": "石川県",
-      "agency": "厚生労働省",
-      "case_type": "工事",
-      "title": "石川労働局職業対策課 空調設備増設工事",
-      "announcement_date": "2026-12-08",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータル（石川県）",
-      "source_id": "kkj-ishikawa-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-08 19:33:36",
-      "prefecture": "全国",
-      "agency": "環境省",
-      "case_type": "役務",
-      "title": "令和８年度再エネ施設導入における生態系保全上の社会的受容性の向上に資する基礎情報調査委託業務【総合評価落札方式】",
-      "announcement_date": "2026-12-08",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-08 19:33:36",
-      "prefecture": "全国",
-      "agency": "厚生労働省",
-      "case_type": "役務",
-      "title": "【東京労働局】令和９年度労働保険年度更新時等に使用する労働保険事務組合用帳票の配送業務委託",
-      "announcement_date": "2026-12-08",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-08 19:33:35",
-      "prefecture": "全国",
-      "agency": "農林水産省",
-      "case_type": "役務",
-      "title": "飯縄山国有林ほか 松くい虫被害木伐倒燻蒸処理事業 東信１",
-      "announcement_date": "2026-12-08",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-08 19:33:35",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "工事",
-      "title": "舞鶴港アモ瀬灯浮標ほか１基全交換工事",
-      "announcement_date": "2026-12-08",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-08 19:33:35",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "令和８年度岡山国道事務所庁舎外構防草シート敷設外作業",
-      "announcement_date": "2026-12-08",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-08 19:33:34",
-      "prefecture": "全国",
-      "agency": "農林水産省",
-      "case_type": "役務",
-      "title": "傍陽山国有林 森林環境保全整備事業 東信15",
-      "announcement_date": "2026-12-08",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-08 19:33:34",
-      "prefecture": "全国",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "【関東地方整備局、横浜本局】令和８年度 首都圏臨海防災センター映像表示装置更新",
-      "announcement_date": "2026-12-08",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-08 19:33:33",
-      "prefecture": "岐阜県",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "令和９年度 丸山ダム管理支所で使用する電気",
-      "announcement_date": "2026-12-08",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータル（岐阜県）",
-      "source_id": "kkj-gifu-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "新潟県",
       "agency": "陸上自衛隊 東部方面会計隊",
       "case_type": "工事",
@@ -2775,7 +219,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/eae/kaikei/eafin/koubo.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "新潟県",
       "agency": "陸上自衛隊 東部方面会計隊",
       "case_type": "工事",
@@ -2787,7 +231,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/eae/kaikei/eafin/koubo.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "新潟県",
       "agency": "陸上自衛隊 東部方面会計隊",
       "case_type": "工事",
@@ -2799,7 +243,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/eae/kaikei/eafin/koubo.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "新潟県",
       "agency": "陸上自衛隊 東部方面会計隊",
       "case_type": "工事",
@@ -2811,7 +255,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/eae/kaikei/eafin/koubo.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "新潟県",
       "agency": "陸上自衛隊 東部方面会計隊",
       "case_type": "工事",
@@ -2823,199 +267,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/eae/kaikei/eafin/koubo.html"
     },
     {
-      "retrieved_at": "2026-12-16 19:15:16",
-      "prefecture": "岐阜県",
-      "agency": "岐阜県八百津町",
-      "case_type": "工事",
-      "title": "第教工-17号 八百津小学校外2校空調設備設置工事",
-      "announcement_date": "2026-12-07",
-      "url": "https://www.town.yaotsu.lg.jp/secure/13028/kyoukou-17.pdf",
-      "source": "官公需情報ポータル（岐阜県）",
-      "source_id": "kkj-gifu-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-08 19:33:34",
-      "prefecture": "全国",
-      "agency": "農林水産省",
-      "case_type": "役務",
-      "title": "【九州森林管理局】自動体外式除細動器（AED）",
-      "announcement_date": "2026-12-07",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-07 19:05:27",
-      "prefecture": "石川県",
-      "agency": "独立行政法人国立病院機構石川病院",
-      "case_type": "役務",
-      "title": "A重油調達契約",
-      "announcement_date": "2026-12-07",
-      "url": "https://ishikawa.hosp.go.jp/files/000264936.pdf",
-      "source": "官公需情報ポータル（石川県）",
-      "source_id": "kkj-ishikawa-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-07 00:00:00",
-      "prefecture": "福井県",
-      "agency": "福井県鯖江市",
-      "case_type": "工事",
-      "title": "消火栓設置工事（PDF：111KB）",
-      "announcement_date": "2026-12-07",
-      "url": "https://www.city.sabae.fukui.jp/about_city/bid/sonotanyusatsu/reiwa8seigen/Zaimu0120261202100.files/20261217_15koukoku.pdf",
-      "source": "官公需情報ポータル（福井県）",
-      "source_id": "kkj-fukui-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-04 19:46:19",
-      "prefecture": "全国",
-      "agency": "防衛省",
-      "case_type": "役務",
-      "title": "Ｃ３棟オフィス改革に伴うNeed to Knowの原則に即した会議室の創設に向けた執務室改修役務（その１）",
-      "announcement_date": "2026-12-04",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-04 19:46:19",
-      "prefecture": "全国",
-      "agency": "防衛省",
-      "case_type": "役務",
-      "title": "日ウクライナＷＰＳ会議に係る支援役務",
-      "announcement_date": "2026-12-04",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-04 19:46:19",
-      "prefecture": "全国",
-      "agency": "経済産業省",
-      "case_type": "設計・測量・コンサル",
-      "title": "【本省】令和８年度重要技術総合管理事業（認定支援機関制度設計に関連する調査事業）",
-      "announcement_date": "2026-12-04",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-04 19:46:17",
-      "prefecture": "全国",
-      "agency": "国家公安委員会（警察庁）",
-      "case_type": "工事",
-      "title": "【電子可】通信機器更新等工事",
-      "announcement_date": "2026-12-04",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-04 19:46:16",
-      "prefecture": "全国",
-      "agency": "法務省",
-      "case_type": "役務",
-      "title": "令和８年度横浜刑務所横須賀刑務支所電話設備更新整備",
-      "announcement_date": "2026-12-04",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-04 19:46:16",
-      "prefecture": "全国",
-      "agency": "環境省",
-      "case_type": "役務",
-      "title": "令和８年度放射線健康管理・健康不安対策事業（放射線に係る暮らしの手引きに関する調査・検討）委託業務",
-      "announcement_date": "2026-12-04",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-04 19:06:21",
-      "prefecture": "新潟県",
-      "agency": "独立行政法人国立病院機構西新潟中央病院",
-      "case_type": "役務",
-      "title": "医療ガス設備保守点検業務委託 一式",
-      "announcement_date": "2026-12-04",
-      "url": "https://nishiniigata.hosp.go.jp/assets/pdf/supply/nyuusatu20261204-02.pdf",
-      "source": "官公需情報ポータル（新潟県）",
-      "source_id": "kkj-niigata-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-04 19:05:08",
-      "prefecture": "新潟県",
-      "agency": "新潟県阿賀野市",
-      "case_type": "役務",
-      "title": "税委第12号_給与支払報告書等パンチ入力業務委託",
-      "announcement_date": "2026-12-04",
-      "url": "https://www.city.agano.niigata.jp/material/files/group/6/zeii12_kokoku.pdf",
-      "source": "官公需情報ポータル（新潟県）",
-      "source_id": "kkj-niigata-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-04 19:05:04",
-      "prefecture": "全国",
-      "agency": "法務省",
-      "case_type": "工事",
-      "title": "R8.11.30取消公告 札幌刑務所職員宿舎新営工事監理業務",
-      "announcement_date": "2026-12-04",
-      "url": "https://www.moj.go.jp/content/001475570.pdf",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-04 19:46:19",
-      "prefecture": "全国",
-      "agency": "厚生労働省",
-      "case_type": "工事",
-      "title": "宇都宮第２地方合同庁舎 ２・３・４階男女トイレ改修工事",
-      "announcement_date": "2026-12-03",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-03 19:46:19",
-      "prefecture": "全国",
-      "agency": "防衛省",
-      "case_type": "役務",
-      "title": "柘植撤去及び植栽等役務",
-      "announcement_date": "2026-12-03",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-03 19:46:18",
-      "prefecture": "全国",
-      "agency": "国家公安委員会（警察庁）",
-      "case_type": "工事",
-      "title": "皇宮警察本部宿舎(千代田区１，２，３）給水装置改修工事〈仮設給水管〉",
-      "announcement_date": "2026-12-03",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "富山県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "役務",
@@ -3027,235 +279,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-02 19:44:33",
-      "prefecture": "全国",
-      "agency": "国家公安委員会（警察庁）",
-      "case_type": "役務",
-      "title": "無停電電源装置調達及び交換作業",
-      "announcement_date": "2026-12-02",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-02 19:44:32",
-      "prefecture": "新潟県",
-      "agency": "国土交通省",
-      "case_type": "役務",
-      "title": "令和８年度新潟防災センター庁舎ペアガラス化作業",
-      "announcement_date": "2026-12-02",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータル（新潟県）",
-      "source_id": "kkj-niigata-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-02 19:44:32",
-      "prefecture": "全国",
-      "agency": "農林水産省",
-      "case_type": "建築・解体",
-      "title": "石狩森林管理署余市浜中宿舎ボイラー交換業務",
-      "announcement_date": "2026-12-02",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-02 19:44:32",
-      "prefecture": "新潟県",
-      "agency": "国家公安委員会（警察庁）",
-      "case_type": "工事",
-      "title": "【新潟県情報通信部】通信機器等設置工事２",
-      "announcement_date": "2026-12-01",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータル（新潟県）",
-      "source_id": "kkj-niigata-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-01 19:33:56",
-      "prefecture": "全国",
-      "agency": "農林水産省",
-      "case_type": "役務",
-      "title": "操山国有林歩道測量設計業務委託",
-      "announcement_date": "2026-12-01",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-01 19:33:56",
-      "prefecture": "全国",
-      "agency": "厚生労働省",
-      "case_type": "役務",
-      "title": "庁舎電力供給契約",
-      "announcement_date": "2026-12-01",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-01 19:33:56",
-      "prefecture": "全国",
-      "agency": "環境省",
-      "case_type": "役務",
-      "title": "令和８年度GREEN×EXPOにおける地域脱炭素施策情報発信委託業務【総合評価落札方式】",
-      "announcement_date": "2026-12-01",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-01 19:33:55",
-      "prefecture": "全国",
-      "agency": "金融庁",
-      "case_type": "役務",
-      "title": "クライアント運用管理ソフトウェアの導入に係る調達",
-      "announcement_date": "2026-12-01",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-01 19:33:52",
-      "prefecture": "新潟県",
-      "agency": "国土交通省",
-      "case_type": "建築・解体",
-      "title": "令和８年度信濃第二宿舎改修作業",
-      "announcement_date": "2026-12-01",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータル（新潟県）",
-      "source_id": "kkj-niigata-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-01 19:33:50",
-      "prefecture": "全国",
-      "agency": "厚生労働省",
-      "case_type": "役務",
-      "title": "令和９年度 群馬労働局管内６施設で使用する電力供給契約",
-      "announcement_date": "2026-12-01",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-01 19:09:44",
-      "prefecture": "全国",
-      "agency": "国家公安委員会（警察庁）北海道警察本部総務部施設課",
-      "case_type": "役務",
-      "title": "警察本部庁舎電力需給契約入札告示",
-      "announcement_date": "2026-12-01",
-      "url": "https://www.police.pref.hokkaido.lg.jp/info/soumu/sisetu/date/2027-01/2027-0114-denryoku-770/02.pdf",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-01 19:33:51",
-      "prefecture": "全国",
-      "agency": "環境省",
-      "case_type": "設計・測量・コンサル",
-      "title": "令和8年度瀬戸内海国立公園六甲地域における航空レーザ測量データ等活用による現況調査業務",
-      "announcement_date": "2026-11-30",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-01 19:33:51",
-      "prefecture": "全国",
-      "agency": "国家公安委員会（警察庁）",
-      "case_type": "役務",
-      "title": "19インチラック等設置作業",
-      "announcement_date": "2026-11-30",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-01 19:33:50",
-      "prefecture": "岐阜県",
-      "agency": "厚生労働省",
-      "case_type": "役務",
-      "title": "令和９年度 岐阜労働局管内６庁舎で使用する高圧電力の供給契約（単価契約）",
-      "announcement_date": "2026-11-30",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータル（岐阜県）",
-      "source_id": "kkj-gifu-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-11-30 19:17:09",
-      "prefecture": "全国",
-      "agency": "厚生労働省",
-      "case_type": "役務",
-      "title": "令和９年度宇都宮第２地方合同庁舎で使用する都市ガス供給契約",
-      "announcement_date": "2026-11-30",
-      "url": "https://www.p-portal.go.jp/pps-web-biz/UAA01/OAA0101",
-      "source": "官公需情報ポータルAPI（全省庁）",
-      "source_id": "kkj-national-ministries",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-11-30 19:14:25",
-      "prefecture": "岐阜県",
-      "agency": "独立行政法人国立病院機構長良医療センター",
-      "case_type": "役務",
-      "title": "理髪業務委託契約",
-      "announcement_date": "2026-11-30",
-      "url": "https://nagara.hosp.go.jp/profession/bid/pdf/2026/nagara_bid_2026113001.pdf",
-      "source": "官公需情報ポータル（岐阜県）",
-      "source_id": "kkj-gifu-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-11-30 19:07:11",
-      "prefecture": "岐阜県",
-      "agency": "岐阜県岐阜市",
-      "case_type": "工事",
-      "title": "11月30日 機械器具 86 鏡岩水源地新3号取水ポンプ更新工事",
-      "announcement_date": "2026-11-30",
-      "url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/042/659/koukoku86.pdf",
-      "source": "官公需情報ポータル（岐阜県）",
-      "source_id": "kkj-gifu-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-11-30 19:05:12",
-      "prefecture": "新潟県",
-      "agency": "新潟県糸魚川市",
-      "case_type": "工事",
-      "title": "ガ水第8-10号 糸魚川地区消火栓更新工事 [PDFファイル／143KB]",
-      "announcement_date": "2026-11-30",
-      "url": "https://www.city.itoigawa.lg.jp/uploaded/attachment/21146.pdf",
-      "source": "官公需情報ポータル（新潟県）",
-      "source_id": "kkj-niigata-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-11-30 00:00:00",
-      "prefecture": "福井県",
-      "agency": "福井県鯖江市",
-      "case_type": "工事",
-      "title": "令和9年1月14日執行入札公告（環境衛生センター最初沈殿池電気設備改築工事（第26202号）工事)",
-      "announcement_date": "2026-11-30",
-      "url": "https://www.city.sabae.fukui.jp/about_city/bid/sonotanyusatsu/reiwa8seigen/Zaimu01202609281837.files/2026.11.30.r8_kokuji_210.pdf",
-      "source": "官公需情報ポータル（福井県）",
-      "source_id": "kkj-fukui-url",
-      "source_url": "https://www.kkj.go.jp/api/"
-    },
-    {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "富山県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "役務",
@@ -3267,7 +291,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "福井県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "役務",
@@ -3279,7 +303,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "富山県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "役務",
@@ -3291,7 +315,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "福井県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "工事",
@@ -3303,7 +327,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "福井県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "役務",
@@ -3315,7 +339,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "福井県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "役務",
@@ -3327,7 +351,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "福井県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "役務",
@@ -3339,7 +363,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "富山県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "役務",
@@ -3351,7 +375,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "役務",
@@ -3363,7 +387,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "役務",
@@ -3375,7 +399,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "役務",
@@ -3387,7 +411,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "役務",
@@ -3399,7 +423,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "役務",
@@ -3411,7 +435,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "建築・解体",
@@ -3423,7 +447,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "富山県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "役務",
@@ -3435,7 +459,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "役務",
@@ -3447,7 +471,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "役務",
@@ -3459,7 +483,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "建築・解体",
@@ -3471,7 +495,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "福井県",
       "agency": "陸上自衛隊 中部方面会計隊",
       "case_type": "建築・解体",
@@ -3483,7 +507,7 @@
       "source_url": "https://www.mod.go.jp/gsdf/mae/mafin/k/k.files/sheet003.htm"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "建築・解体",
@@ -3495,7 +519,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/gyomu/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "建築・解体",
@@ -3507,7 +531,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/gyomu/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "建築・解体",
@@ -3519,7 +543,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/gyomu/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "設計・測量・コンサル",
@@ -3531,7 +555,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/gyomu/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "設計・測量・コンサル",
@@ -3543,7 +567,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/gyomu/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "設計・測量・コンサル",
@@ -3555,7 +579,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/gyomu/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "設計・測量・コンサル",
@@ -3567,7 +591,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/gyomu/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "建築・解体",
@@ -3579,7 +603,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/gyomu/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "建築・解体",
@@ -3591,7 +615,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/gyomu/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "建築・解体",
@@ -3603,7 +627,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/gyomu/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "設計・測量・コンサル",
@@ -3615,7 +639,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/gyomu/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "設計・測量・コンサル",
@@ -3627,7 +651,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/gyomu/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "建築・解体",
@@ -3639,7 +663,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "工事",
@@ -3651,7 +675,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "建築・解体",
@@ -3663,7 +687,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "建築・解体",
@@ -3675,7 +699,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "建築・解体",
@@ -3687,7 +711,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "建築・解体",
@@ -3699,7 +723,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "建築・解体",
@@ -3711,7 +735,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "建築・解体",
@@ -3723,7 +747,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "建築・解体",
@@ -3735,7 +759,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "工事",
@@ -3747,7 +771,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "工事",
@@ -3759,7 +783,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "工事",
@@ -3771,7 +795,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "工事",
@@ -3783,7 +807,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "工事",
@@ -3795,7 +819,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "工事",
@@ -3807,7 +831,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "工事",
@@ -3819,7 +843,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "工事",
@@ -3831,7 +855,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "工事",
@@ -3843,7 +867,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "建築・解体",
@@ -3855,7 +879,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "建築・解体",
@@ -3867,7 +891,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "工事",
@@ -3879,7 +903,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "工事",
@@ -3891,7 +915,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "工事",
@@ -3903,7 +927,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "工事",
@@ -3915,7 +939,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "工事",
@@ -3927,7 +951,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "工事",
@@ -3939,7 +963,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "工事",
@@ -3951,7 +975,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "工事",
@@ -3963,7 +987,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "工事",
@@ -3975,7 +999,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "工事",
@@ -3987,7 +1011,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "工事",
@@ -3999,7 +1023,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "石川県",
       "agency": "近畿中部防衛局",
       "case_type": "工事",
@@ -4011,7 +1035,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "岐阜県",
       "agency": "岐阜県",
       "case_type": "建築・解体",
@@ -4023,7 +1047,7 @@
       "source_url": "https://www.pref.gifu.lg.jp/bid/search/search.php"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "岐阜県",
       "agency": "近畿中部防衛局",
       "case_type": "設計・測量・コンサル",
@@ -4035,7 +1059,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/gyomu/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "岐阜県",
       "agency": "近畿中部防衛局",
       "case_type": "建築・解体",
@@ -4047,7 +1071,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/gyomu/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "岐阜県",
       "agency": "近畿中部防衛局",
       "case_type": "建築・解体",
@@ -4059,7 +1083,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/gyomu/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "岐阜県",
       "agency": "近畿中部防衛局",
       "case_type": "設計・測量・コンサル",
@@ -4071,7 +1095,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/gyomu/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "岐阜県",
       "agency": "近畿中部防衛局",
       "case_type": "建築・解体",
@@ -4083,7 +1107,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/gyomu/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "岐阜県",
       "agency": "近畿中部防衛局",
       "case_type": "建築・解体",
@@ -4095,7 +1119,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/gyomu/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "岐阜県",
       "agency": "近畿中部防衛局",
       "case_type": "設計・測量・コンサル",
@@ -4107,7 +1131,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/gyomu/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "岐阜県",
       "agency": "近畿中部防衛局",
       "case_type": "設計・測量・コンサル",
@@ -4119,7 +1143,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/gyomu/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "岐阜県",
       "agency": "近畿中部防衛局",
       "case_type": "建築・解体",
@@ -4131,7 +1155,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "岐阜県",
       "agency": "近畿中部防衛局",
       "case_type": "建築・解体",
@@ -4143,7 +1167,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "岐阜県",
       "agency": "近畿中部防衛局",
       "case_type": "建築・解体",
@@ -4155,7 +1179,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "岐阜県",
       "agency": "近畿中部防衛局",
       "case_type": "建築・解体",
@@ -4167,7 +1191,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "岐阜県",
       "agency": "近畿中部防衛局",
       "case_type": "建築・解体",
@@ -4179,7 +1203,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "岐阜県",
       "agency": "近畿中部防衛局",
       "case_type": "建築・解体",
@@ -4191,7 +1215,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "岐阜県",
       "agency": "近畿中部防衛局",
       "case_type": "建築・解体",
@@ -4203,7 +1227,7 @@
       "source_url": "https://www.mod.go.jp/rdb/kinchu/contract/construction/about/koji/07ippan.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "国土交通省",
       "case_type": "公募・プロポーザル",
@@ -4215,7 +1239,7 @@
       "source_url": "https://www.mlit.go.jp/appli/file000001.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "人事院",
       "case_type": "工事",
@@ -4227,7 +1251,7 @@
       "source_url": "https://www.jinji.go.jp/shinsei/tyoutatu.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "文部科学省",
       "case_type": "公募・プロポーザル",
@@ -4239,7 +1263,7 @@
       "source_url": "https://www.mext.go.jp/b_menu/choutatsu/index.htm"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "財務省",
       "case_type": "工事",
@@ -4251,7 +1275,7 @@
       "source_url": "https://www.mof.go.jp/application-contact/procurement/index.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "法務省",
       "case_type": "工事",
@@ -4263,7 +1287,7 @@
       "source_url": "https://www.moj.go.jp/chotatsu_index.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "人事院",
       "case_type": "工事",
@@ -4275,7 +1299,7 @@
       "source_url": "https://www.jinji.go.jp/shinsei/tyoutatu.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "会計検査院",
       "case_type": "工事",
@@ -4287,7 +1311,7 @@
       "source_url": "https://www.jbaudit.go.jp/proc/"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "会計検査院",
       "case_type": "工事",
@@ -4299,7 +1323,7 @@
       "source_url": "https://www.jbaudit.go.jp/proc/"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "会計検査院",
       "case_type": "工事",
@@ -4311,7 +1335,7 @@
       "source_url": "https://www.jbaudit.go.jp/proc/"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "消費者庁",
       "case_type": "設計・測量・コンサル",
@@ -4323,7 +1347,7 @@
       "source_url": "https://www.caa.go.jp/notice/procurement/"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "経済産業省",
       "case_type": "工事",
@@ -4335,7 +1359,7 @@
       "source_url": "https://www.meti.go.jp/information/publicoffer/index.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "経済産業省",
       "case_type": "工事",
@@ -4347,7 +1371,7 @@
       "source_url": "https://www.meti.go.jp/information/publicoffer/index.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "農林水産省",
       "case_type": "工事",
@@ -4359,7 +1383,7 @@
       "source_url": "https://www.maff.go.jp/j/supply/index.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "法務省",
       "case_type": "工事",
@@ -4371,7 +1395,7 @@
       "source_url": "https://www.moj.go.jp/chotatsu_index.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "農林水産省",
       "case_type": "役務",
@@ -4383,7 +1407,7 @@
       "source_url": "https://www.maff.go.jp/j/supply/index.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "農林水産省",
       "case_type": "設計・測量・コンサル",
@@ -4395,7 +1419,7 @@
       "source_url": "https://www.maff.go.jp/j/supply/index.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "厚生労働省",
       "case_type": "設計・測量・コンサル",
@@ -4407,7 +1431,7 @@
       "source_url": "https://www.mhlw.go.jp/stf/shinsei_boshu/choutatsujouhou/chotatu/index.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "会計検査院",
       "case_type": "設計・測量・コンサル",
@@ -4419,7 +1443,7 @@
       "source_url": "https://www.jbaudit.go.jp/proc/"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "会計検査院",
       "case_type": "設計・測量・コンサル",
@@ -4431,7 +1455,7 @@
       "source_url": "https://www.jbaudit.go.jp/proc/"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "会計検査院",
       "case_type": "工事",
@@ -4443,7 +1467,7 @@
       "source_url": "https://www.jbaudit.go.jp/proc/"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "防衛省",
       "case_type": "役務",
@@ -4455,7 +1479,7 @@
       "source_url": "https://www.mod.go.jp/j/budget/chotatsu/"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "国土交通省",
       "case_type": "工事",
@@ -4467,7 +1491,7 @@
       "source_url": "https://www.mlit.go.jp/appli/file000001.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "法務省",
       "case_type": "工事",
@@ -4479,7 +1503,7 @@
       "source_url": "https://www.moj.go.jp/chotatsu_index.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "国土交通省",
       "case_type": "公募・プロポーザル",
@@ -4491,7 +1515,7 @@
       "source_url": "https://www.mlit.go.jp/appli/file000001.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "金融庁",
       "case_type": "建築・解体",
@@ -4503,7 +1527,7 @@
       "source_url": "https://www.fsa.go.jp/common/choutatu/index.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "財務省",
       "case_type": "公募・プロポーザル",
@@ -4515,7 +1539,7 @@
       "source_url": "https://www.mof.go.jp/application-contact/procurement/index.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "財務省",
       "case_type": "公募・プロポーザル",
@@ -4527,7 +1551,7 @@
       "source_url": "https://www.mof.go.jp/application-contact/procurement/index.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "デジタル庁",
       "case_type": "公募・プロポーザル",
@@ -4539,7 +1563,7 @@
       "source_url": "https://www.digital.go.jp/procurement"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "警察庁",
       "case_type": "公募・プロポーザル",
@@ -4551,7 +1575,7 @@
       "source_url": "https://www.npa.go.jp/news/procurement/npa/index.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "国土交通省",
       "case_type": "設計・測量・コンサル",
@@ -4563,7 +1587,7 @@
       "source_url": "https://www.mlit.go.jp/appli/file000001.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "国土交通省",
       "case_type": "工事",
@@ -4575,7 +1599,7 @@
       "source_url": "https://www.mlit.go.jp/appli/file000001.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "警察庁",
       "case_type": "工事",
@@ -4587,7 +1611,7 @@
       "source_url": "https://www.npa.go.jp/news/procurement/npa/index.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "会計検査院",
       "case_type": "工事",
@@ -4599,7 +1623,7 @@
       "source_url": "https://www.jbaudit.go.jp/proc/"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "経済産業省",
       "case_type": "工事",
@@ -4611,7 +1635,7 @@
       "source_url": "https://www.meti.go.jp/information/publicoffer/index.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "デジタル庁",
       "case_type": "役務",
@@ -4623,7 +1647,7 @@
       "source_url": "https://www.digital.go.jp/procurement"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "国土交通省",
       "case_type": "役務",
@@ -4635,7 +1659,7 @@
       "source_url": "https://www.mlit.go.jp/appli/file000001.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "農林水産省",
       "case_type": "設計・測量・コンサル",
@@ -4647,7 +1671,7 @@
       "source_url": "https://www.maff.go.jp/j/supply/index.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "デジタル庁",
       "case_type": "設計・測量・コンサル",
@@ -4659,7 +1683,7 @@
       "source_url": "https://www.digital.go.jp/procurement"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "人事院",
       "case_type": "役務",
@@ -4671,7 +1695,7 @@
       "source_url": "https://www.jinji.go.jp/shinsei/tyoutatu.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "宮内庁",
       "case_type": "設計・測量・コンサル",
@@ -4683,7 +1707,7 @@
       "source_url": "https://www.kunaicho.go.jp/kunaicho/chotatsu/"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "デジタル庁",
       "case_type": "公募・プロポーザル",
@@ -4695,7 +1719,7 @@
       "source_url": "https://www.digital.go.jp/procurement"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "経済産業省",
       "case_type": "役務",
@@ -4707,7 +1731,7 @@
       "source_url": "https://www.meti.go.jp/information/publicoffer/index.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "経済産業省",
       "case_type": "設計・測量・コンサル",
@@ -4719,7 +1743,7 @@
       "source_url": "https://www.meti.go.jp/information/publicoffer/index.html"
     },
     {
-      "retrieved_at": "2026-12-29 09:23:36",
+      "retrieved_at": "2026-12-30 06:59:03",
       "prefecture": "全国",
       "agency": "経済産業省",
       "case_type": "設計・測量・コンサル",
